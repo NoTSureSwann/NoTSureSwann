@@ -1,15 +1,15 @@
-<h1 align="center">Hi, I'm Swandaru Tirta Sandhika 👋</h1>
-<h3 align="center">Daru / Dika — Software Engineer in progress, AI Engineer in the making</h3>
-
-<p align="center">
-  <i>Software Engineering student · Remote Technical Support Specialist (AI-integrated) · Developer Advocate @ Team Roket</i>
-</p>
-
-<p align="center">
-  <a href="https://github.com/NoTSureSwann">
-    <img src="https://img.shields.io/github/followers/NoTSureSwann?label=Follow&style=social" alt="GitHub followers"/>
-  </a>
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/render?type=waving&color=auto&height=250&section=header&text=Swandaru%20Tirta&subtitle=Software%20Engineer%20%2F%20AI%20Engineer%20in%20the%20making&theme=tokyonight&fontSize=40&fontAlignY=45" alt="Header Banner" />
+  
+  <p align="center">
+    <a href="https://github.com/NoTSureSwann">
+      <img src="https://visitor-badge.laobi.icu/badge?page_id=NoTSureSwann.NoTSureSwann" alt="Visitors Count"/>
+    </a>
+    <a href="https://github.com/NoTSureSwann">
+      <img src="https://img.shields.io/github/followers/NoTSureSwann?label=Followers&style=flat-square&color=3FCF8E" alt="GitHub followers"/>
+    </a>
+  </p>
+</div>
 
 ---
 
