@@ -121,8 +121,9 @@
 ### 📫 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/NoTSureSwann"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <!-- Tambahkan link LinkedIn / Email / portfolio di sini -->
+  <a href="https://github.com/NoTSureSwann"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/swandaru-tirta-sandhika/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:Swandarudika16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <p align="center"><i>"Building systems that think carefully, and governance layers that keep them honest."</i></p>
